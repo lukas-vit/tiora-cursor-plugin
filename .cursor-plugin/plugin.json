@@ -1,0 +1,23 @@
+{
+  "name": "tiora",
+  "displayName": "Tiora",
+  "version": "1.0.0",
+  "description": "QA test management via remote MCP: search tests, create cases and runs, record results, and file defects in your Tiora workspace.",
+  "author": {
+    "name": "Tiora",
+    "email": "info@tiora.cz"
+  },
+  "homepage": "https://www.tiora.cz",
+  "repository": "https://github.com/lukas-vit/tiora-cursor-plugin",
+  "license": "MIT",
+  "keywords": [
+    "qa",
+    "testing",
+    "test-management",
+    "defects",
+    "mcp"
+  ],
+  "logo": "./assets/logo.png",
+  "mcpServers": "./mcp.json",
+  "skills": "./skills"
+}
