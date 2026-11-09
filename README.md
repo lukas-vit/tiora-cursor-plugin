@@ -4,6 +4,8 @@ Thin Cursor Marketplace packaging for [Tiora](https://www.tiora.cz) QA test mana
 
 This repository is **connector packaging only** (manifest, MCP URL, skill, assets). The Tiora product application remains proprietary.
 
+Docs: [https://www.tiora.cz/docs/mcp](https://www.tiora.cz/docs/mcp)
+
 ## Install
 
 ### After Marketplace listing
@@ -12,40 +14,47 @@ Install **Tiora** from the [Cursor Marketplace](https://cursor.com/marketplace),
 
 ### Manual remote MCP
 
-Add to Cursor MCP settings:
+Paste into project `.cursor/mcp.json` or `~/.cursor/mcp.json`:
 
 ```json
 {
   "mcpServers": {
     "tiora": {
-      "url": "https://www.tiora.cz/mcp"
+      "url": "https://www.tiora.cz/mcp",
+      "auth": {
+        "CLIENT_ID": "https://cursor.com",
+        "scopes": ["read", "write", "offline_access"]
+      }
     }
   }
 }
 ```
 
-Then authenticate; the grant binds **one Workspace**. Your Tiora role still applies.
+Cursor needs `auth.CLIENT_ID` (URL-only config fails dynamic client registration). Then Authenticate when Cursor prompts for OAuth. The grant binds **one Workspace**. Your Tiora role still applies.
 
 ## What you can do
 
-- Search Tests, Test Runs, and Defects
+- List Projects and Test Cases (folder, label, lifecycle filters)
+- Search Tests, Test Runs and Defects
 - Create and revise Test Cases
 - Create Test Runs and record outcomes
 - File and update Defects
 
-Prefer Artifact Keys (for example `PAY-T12`, `PAY-R3`). Do not invent a Workspace id.
+Tiora does not run tests. It stores cases and the results you or the agent report.
+
+Prefer Artifact Keys (for example `PAY-T7`, `PAY-R3`). Do not invent a Workspace id. Prefer `get_test_run` summary detail for large runs.
 
 See the bundled `skills/get-started` skill for the core workflow.
 
 ## Privacy and terms
 
-- [Privacy](https://www.tiora.cz/privacy)
-- [Terms](https://www.tiora.cz/terms)
-- [Support](https://www.tiora.cz/support)
+- [Privacy](https://www.tiora.cz/en/privacy)
+- [Terms](https://www.tiora.cz/en/terms)
+- [Support](https://www.tiora.cz/en/support)
 
 ## License
 
-MIT for this packaging repository. Tiora the product is proprietary — see [tiora.cz](https://www.tiora.cz).
+MIT for this packaging repository. Tiora the product is proprietary. See [tiora.cz](https://www.tiora.cz).
 
 ## Publish
 

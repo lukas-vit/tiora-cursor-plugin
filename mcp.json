@@ -1,7 +1,11 @@
 {
   "mcpServers": {
     "tiora": {
-      "url": "https://www.tiora.cz/mcp"
+      "url": "https://www.tiora.cz/mcp",
+      "auth": {
+        "CLIENT_ID": "https://cursor.com",
+        "scopes": ["read", "write", "offline_access"]
+      }
     }
   }
 }
