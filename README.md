@@ -1,6 +1,6 @@
-# Tiora Cursor plugin
+# Tiora plugin for Grok Build
 
-Thin Cursor Marketplace packaging for [Tiora](https://www.tiora.cz) QA test management. Connects Cursor to the hosted Hybrid MCP server at `https://www.tiora.cz/mcp`.
+Thin Grok Build Marketplace packaging for [Tiora](https://www.tiora.cz) QA test management. Connects Grok Build to the hosted Hybrid MCP server at `https://www.tiora.cz/mcp`. Cursor is now the Grok Build desktop app.
 
 This repository is **connector packaging only** (manifest, MCP URL, skill, assets). The Tiora product application remains proprietary.
 
@@ -10,7 +10,7 @@ Docs: [https://www.tiora.cz/docs/mcp](https://www.tiora.cz/docs/mcp)
 
 ### After Marketplace listing
 
-Install **Tiora** from the [Cursor Marketplace](https://cursor.com/marketplace), then complete OAuth when prompted.
+Install **Tiora** from the [Grok Build Marketplace](https://cursor.com/marketplace), then complete OAuth when prompted.
 
 ### Manual remote MCP
 
@@ -30,7 +30,7 @@ Paste into project `.cursor/mcp.json` or `~/.cursor/mcp.json`:
 }
 ```
 
-Cursor needs `auth.CLIENT_ID` (URL-only config fails dynamic client registration). Then Authenticate when Cursor prompts for OAuth. The grant binds **one Workspace**. Your Tiora role still applies.
+Grok Build needs `auth.CLIENT_ID` (URL-only config fails dynamic client registration). Then Authenticate when Grok Build prompts for OAuth. The grant binds **one Workspace**. Your Tiora role still applies.
 
 ## What you can do
 

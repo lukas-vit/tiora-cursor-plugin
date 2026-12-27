@@ -5,7 +5,7 @@ description: Connect to a Tiora QA workspace and run the core test-management wo
 
 # Get started with Tiora
 
-Tiora is a QA test management workspace. After OAuth in Cursor, this plugin is bound to one Workspace. Use Hybrid MCP tools without inventing a Workspace id.
+Tiora is a QA test management workspace. After OAuth in Grok Build, this plugin is bound to one Workspace. Use Hybrid MCP tools without inventing a Workspace id.
 
 Tiora does not run tests. It stores cases and the outcomes a person or agent reports with `record_result`.
 
